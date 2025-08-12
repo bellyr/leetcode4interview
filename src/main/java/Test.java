@@ -9,9 +9,6 @@ public class Test {
 
         BigDecimal bigDecimal = new BigDecimal(0.02f);
         System.out.println(bigDecimal);
-        System.out.println("测试合并commit1");
-        System.out.println("测试合并commit2");
-        System.out.println("测试合并commit3");
 
     }
 
